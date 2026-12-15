@@ -22,7 +22,7 @@ Contato: privacidade@poliz.com.br
 
 ### Visitantes (sem conta)
 
-- Dados de uso (páginas visitadas e ações no app), conforme a seção Dados de Uso (Analytics)
+- Contagem agregada de visitas e, se você aceitar os cookies analíticos, registros de uso (veja Cookies e medição de uso)
 - Preferências armazenadas localmente no seu dispositivo
 
 ### Conta Básica
@@ -87,7 +87,7 @@ Processamos seus dados com base em:
 
 ### Podemos compartilhar com:
 
-- **Processadores autorizados**: Serviços essenciais (hospedagem, autenticação) e a ferramenta de análise de uso (PostHog)
+- **Processadores autorizados**: Serviços essenciais (hospedagem, autenticação) e medição de uso (PostHog)
 - **Autoridades**: Apenas quando legalmente obrigatório
 - **Parceiros de pesquisa**: Apenas dados agregados e anônimos
 
@@ -111,7 +111,7 @@ Prazo de resposta: até 15 dias
 - Criptografia em repouso
 - Acesso limitado por necessidade
 - Backup regular com criptografia
-- Infraestrutura principal em território brasileiro; os dados de uso ficam na União Europeia (ver Dados de Uso)
+- Infraestrutura principal em território brasileiro (veja Transferência internacional de dados)
 
 ## Retenção de Dados
 
@@ -119,54 +119,46 @@ Prazo de resposta: até 15 dias
 - **Conta inativa**: Anonimizados após 2 anos sem acesso
 - **Conta excluída**: Removidos em até 30 dias
 - **Respostas de pesquisas**: Anonimizadas imediatamente
-- **Dados de uso (analytics)**: Mantidos por até 12 meses e excluídos junto com a conta
 
-## Dados de Uso (Analytics)
+## Cookies e medição de uso
 
-Usamos o PostHog, uma ferramenta de análise de uso, para entender como o Poliz é usado e melhorar o app. Os dados ficam em servidores do PostHog na União Europeia.
+### Cookies essenciais
 
-### O que registramos
+Necessários para login, segurança e para lembrar suas escolhas de privacidade. Não podem ser desligados.
 
-- Ações no app, como abrir um projeto de lei, ver o perfil de um parlamentar, seguir um parlamentar, escolher temas e ativar ou abrir notificações
-- Tipo de dispositivo e navegador, e se o app está instalado
+### Medição de uso (analytics)
 
-### O que não enviamos ao PostHog
+Usamos o PostHog, um serviço de analytics contratado pelo Poliz, para entender quais partes da plataforma são úteis e o que precisa melhorar. Não usamos Google Analytics nem ferramentas de publicidade.
 
-- Nome, e-mail, CPF ou foto
-- Dados de perfil, como idade, gênero, renda, escolaridade, raça, religião ou sexualidade
-- O partido dos parlamentares que você segue ou consulta
-- O texto que você digita em buscas ou formulários
-- Seu endereço IP
-- Gravação da tela
+Se você aceitar os cookies analíticos:
 
-### Como você é identificado
+- registramos ações dentro do Poliz, como abrir uma matéria, seguir um parlamentar ou ativar notificações;
+- se você tiver conta, esses registros ficam ligados a um código gerado a partir da sua conta, e não ao seu nome ou e-mail. Esse dado é pseudonimizado: não é anônimo, porque o Poliz consegue relacioná-lo à sua conta, e por isso o tratamos como dado pessoal;
+- o seu endereço IP é descartado antes de o registro ser guardado.
 
-- **Com conta e com consentimento**: suas ações são ligadas a um código pseudônimo gerado a partir da sua conta, nunca ao seu nome ou e-mail. Sem uma chave que só o Poliz tem, esse código não leva à sua conta.
-- **Sem consentimento**: não guardamos nada no seu dispositivo. Sua visita é contada apenas de forma agregada, por um código que muda todos os dias e não identifica você.
+Se você recusar os cookies analíticos:
 
-### Base legal e escolha
+- nada fica gravado no seu navegador para medição;
+- contamos apenas visitas de forma agregada. Para isso, o PostHog calcula um código a partir do IP e do navegador, misturado com um valor aleatório que é trocado e apagado todos os dias. Esse código não liga um dia ao outro nem permite saber quem você é.
 
-- Com consentimento: dados de uso ligados ao código pseudônimo.
-- Legítimo interesse: contagem agregada de visitas de quem não consentiu.
-- Você aceita ou recusa no aviso de cookies e pode mudar a escolha a qualquer momento nas configurações. A mudança vale na hora.
-- Ao excluir sua conta, excluímos também seus dados de uso no PostHog.
+Nunca enviamos ao PostHog: seu nome, e-mail, o que você digita nas buscas, a lista de parlamentares que você segue, dados de perfil ou qualquer informação sobre posição política. Não gravamos sua tela nem sua navegação.
 
-### Transferência internacional
+Base legal: consentimento, para a medição com cookies; legítimo interesse, para a contagem agregada de quem recusa.
 
-Os dados de uso são transferidos para a União Europeia. A transferência segue o art. 33 da LGPD, com as garantias contratuais exigidas pela ANPD.
+Guardamos os registros de uso por até 12 meses. Se você excluir sua conta, apagamos também os registros ligados a ela no PostHog.
 
-## Cookies
+Você pode mudar sua escolha a qualquer momento em Preferências de cookies.
 
-### Usamos:
-
-- Cookies essenciais (autenticação, segurança)
-- Cookies analíticos (PostHog), somente com o seu consentimento e desativáveis a qualquer momento
-
-### Não usamos:
+### Não usamos
 
 - Cookies de publicidade
 - Rastreamento entre sites
 - Fingerprinting de dispositivo
+- Gravação de sessão
+
+## Transferência internacional de dados
+
+Os dados da plataforma são armazenados no Brasil. A exceção são os registros de medição de uso, armazenados pelo PostHog na União Europeia (Frankfurt, Alemanha). A União Europeia é reconhecida pela ANPD como destino com nível adequado de proteção de dados (Resolução CD/ANPD nº 32/2026), o que permite essa transferência nos termos do art. 33, I, da LGPD.
 
 ## Menores de Idade
 
