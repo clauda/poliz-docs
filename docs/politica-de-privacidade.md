@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-Última atualização: Janeiro de 2026
+Última atualização: Dezembro de 2026
 
 Esta política descreve como o Poliz coleta, usa e protege seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei 13.709/2018).
 
@@ -22,9 +22,8 @@ Contato: privacidade@poliz.com.br
 
 ### Visitantes (sem conta)
 
-- Dados de navegação anônimos (páginas visitadas)
+- Contagem agregada de visitas e, se você aceitar os cookies analíticos, registros de uso (veja Cookies e medição de uso)
 - Preferências armazenadas localmente no seu dispositivo
-- Endereço IP anonimizado para estatísticas
 
 ### Conta Básica
 
@@ -88,7 +87,7 @@ Processamos seus dados com base em:
 
 ### Podemos compartilhar com:
 
-- **Processadores autorizados**: Serviços essenciais (hospedagem, autenticação)
+- **Processadores autorizados**: Serviços essenciais (hospedagem, autenticação) e medição de uso (PostHog)
 - **Autoridades**: Apenas quando legalmente obrigatório
 - **Parceiros de pesquisa**: Apenas dados agregados e anônimos
 
@@ -112,7 +111,7 @@ Prazo de resposta: até 15 dias
 - Criptografia em repouso
 - Acesso limitado por necessidade
 - Backup regular com criptografia
-- Infraestrutura em território brasileiro
+- Infraestrutura principal em território brasileiro (veja Transferência internacional de dados)
 
 ## Retenção de Dados
 
@@ -121,18 +120,45 @@ Prazo de resposta: até 15 dias
 - **Conta excluída**: Removidos em até 30 dias
 - **Respostas de pesquisas**: Anonimizadas imediatamente
 
-## Cookies
+## Cookies e medição de uso
 
-### Usamos:
+### Cookies essenciais
 
-- Cookies essenciais (autenticação, segurança)
-- Cookies analíticos próprios (anônimos, podem ser desabilitados)
+Necessários para login, segurança e para lembrar suas escolhas de privacidade. Não podem ser desligados.
 
-### Não usamos:
+### Medição de uso (analytics)
+
+Usamos o PostHog, um serviço de analytics contratado pelo Poliz, para entender quais partes da plataforma são úteis e o que precisa melhorar. Não usamos Google Analytics nem ferramentas de publicidade.
+
+Se você aceitar os cookies analíticos:
+
+- registramos ações dentro do Poliz, como abrir uma matéria, seguir um parlamentar ou ativar notificações;
+- se você tiver conta, esses registros ficam ligados a um código gerado a partir da sua conta, e não ao seu nome ou e-mail. Esse dado é pseudonimizado: não é anônimo, porque o Poliz consegue relacioná-lo à sua conta, e por isso o tratamos como dado pessoal;
+- o seu endereço IP é descartado antes de o registro ser guardado.
+
+Se você recusar os cookies analíticos:
+
+- nada fica gravado no seu navegador para medição;
+- contamos apenas visitas de forma agregada. Para isso, o PostHog calcula um código a partir do IP e do navegador, misturado com um valor aleatório que é trocado e apagado todos os dias. Esse código não liga um dia ao outro nem permite saber quem você é.
+
+Nunca enviamos ao PostHog: seu nome, e-mail, o que você digita nas buscas, a lista de parlamentares que você segue, dados de perfil ou qualquer informação sobre posição política. Não gravamos sua tela nem sua navegação.
+
+Base legal: consentimento, para a medição com cookies; legítimo interesse, para a contagem agregada de quem recusa.
+
+Guardamos os registros de uso por até 12 meses. Se você excluir sua conta, apagamos também os registros ligados a ela no PostHog.
+
+Você pode mudar sua escolha a qualquer momento em Preferências de cookies.
+
+### Não usamos
 
 - Cookies de publicidade
 - Rastreamento entre sites
 - Fingerprinting de dispositivo
+- Gravação de sessão
+
+## Transferência internacional de dados
+
+Os dados da plataforma são armazenados no Brasil. A exceção são os registros de medição de uso, armazenados pelo PostHog na União Europeia (Frankfurt, Alemanha). A União Europeia é reconhecida pela ANPD como destino com nível adequado de proteção de dados (Resolução CD/ANPD nº 32/2026), o que permite essa transferência nos termos do art. 33, I, da LGPD.
 
 ## Menores de Idade
 
