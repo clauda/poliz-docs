@@ -1,6 +1,6 @@
 # Política de Privacidade
 
-Última atualização: Janeiro de 2026
+Última atualização: Dezembro de 2026
 
 Esta política descreve como o Poliz coleta, usa e protege seus dados pessoais, em conformidade com a Lei Geral de Proteção de Dados (LGPD - Lei 13.709/2018).
 
@@ -22,9 +22,8 @@ Contato: privacidade@poliz.com.br
 
 ### Visitantes (sem conta)
 
-- Dados de navegação anônimos (páginas visitadas)
+- Dados de uso (páginas visitadas e ações no app), conforme a seção Dados de Uso (Analytics)
 - Preferências armazenadas localmente no seu dispositivo
-- Endereço IP anonimizado para estatísticas
 
 ### Conta Básica
 
@@ -88,7 +87,7 @@ Processamos seus dados com base em:
 
 ### Podemos compartilhar com:
 
-- **Processadores autorizados**: Serviços essenciais (hospedagem, autenticação)
+- **Processadores autorizados**: Serviços essenciais (hospedagem, autenticação) e a ferramenta de análise de uso (PostHog)
 - **Autoridades**: Apenas quando legalmente obrigatório
 - **Parceiros de pesquisa**: Apenas dados agregados e anônimos
 
@@ -112,7 +111,7 @@ Prazo de resposta: até 15 dias
 - Criptografia em repouso
 - Acesso limitado por necessidade
 - Backup regular com criptografia
-- Infraestrutura em território brasileiro
+- Infraestrutura principal em território brasileiro; os dados de uso ficam na União Europeia (ver Dados de Uso)
 
 ## Retenção de Dados
 
@@ -120,13 +119,48 @@ Prazo de resposta: até 15 dias
 - **Conta inativa**: Anonimizados após 2 anos sem acesso
 - **Conta excluída**: Removidos em até 30 dias
 - **Respostas de pesquisas**: Anonimizadas imediatamente
+- **Dados de uso (analytics)**: Mantidos por até 12 meses e excluídos junto com a conta
+
+## Dados de Uso (Analytics)
+
+Usamos o PostHog, uma ferramenta de análise de uso, para entender como o Poliz é usado e melhorar o app. Os dados ficam em servidores do PostHog na União Europeia.
+
+### O que registramos
+
+- Ações no app, como abrir um projeto de lei, ver o perfil de um parlamentar, seguir um parlamentar, escolher temas e ativar ou abrir notificações
+- Tipo de dispositivo e navegador, e se o app está instalado
+
+### O que não enviamos ao PostHog
+
+- Nome, e-mail, CPF ou foto
+- Dados de perfil, como idade, gênero, renda, escolaridade, raça, religião ou sexualidade
+- O partido dos parlamentares que você segue ou consulta
+- O texto que você digita em buscas ou formulários
+- Seu endereço IP
+- Gravação da tela
+
+### Como você é identificado
+
+- **Com conta e com consentimento**: suas ações são ligadas a um código pseudônimo gerado a partir da sua conta, nunca ao seu nome ou e-mail. Sem uma chave que só o Poliz tem, esse código não leva à sua conta.
+- **Sem consentimento**: não guardamos nada no seu dispositivo. Sua visita é contada apenas de forma agregada, por um código que muda todos os dias e não identifica você.
+
+### Base legal e escolha
+
+- Com consentimento: dados de uso ligados ao código pseudônimo.
+- Legítimo interesse: contagem agregada de visitas de quem não consentiu.
+- Você aceita ou recusa no aviso de cookies e pode mudar a escolha a qualquer momento nas configurações. A mudança vale na hora.
+- Ao excluir sua conta, excluímos também seus dados de uso no PostHog.
+
+### Transferência internacional
+
+Os dados de uso são transferidos para a União Europeia. A transferência segue o art. 33 da LGPD, com as garantias contratuais exigidas pela ANPD.
 
 ## Cookies
 
 ### Usamos:
 
 - Cookies essenciais (autenticação, segurança)
-- Cookies analíticos próprios (anônimos, podem ser desabilitados)
+- Cookies analíticos (PostHog), somente com o seu consentimento e desativáveis a qualquer momento
 
 ### Não usamos:
 
